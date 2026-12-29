@@ -73,13 +73,13 @@ button.warn{border-color:var(--red);color:var(--red)}
 #battle{position:absolute;inset:0;pointer-events:none}
 #bar{position:absolute;left:calc(14px + var(--sl));right:calc(14px + var(--sr));bottom:calc(14px + var(--sb));display:grid;grid-template-columns:minmax(210px,1.05fr) minmax(320px,1.7fr) minmax(190px,.85fr);gap:12px;align-items:end;pointer-events:auto}
 #bar>div{background:linear-gradient(#2b3f8cf5,#17204ef5);border:3px solid #f4ead8;border-radius:10px;padding:10px}
-#foes{display:grid;gap:7px}#foes:empty{visibility:hidden}#foes button{text-align:left;background:#ffffff14;border-color:transparent;padding:.35em .6em;min-height:44px;font-size:.92em}#foes.pick button{border-color:var(--gold)}
+#foes{display:grid;gap:7px}#foes:empty{visibility:hidden}#foes button{text-align:left;background:#ffffff14;border-color:transparent;padding:.35em .6em;min-height:44px;font-size:.92em}#foes.pick button{border-color:var(--gold)}#foes button.sel{border-color:#ffd35c;background:#ffd35c3d;box-shadow:0 0 0 2px #ffd35c}
 #foes em{display:block;color:#cfe0ff;font-weight:400;font-size:.88em;margin:0}#foes em.warn{color:#ffd35c;font-weight:700}
-#foes u{text-decoration:none;font-size:.74em;background:#0d1330;border-radius:4px;padding:.1em .45em;margin-left:.4em;color:#ffe2a0;white-space:nowrap}
+#foes u{text-decoration:none;font-size:.74em;background:#0d1330;border-radius:4px;padding:.1em .45em;margin-right:.3em;color:#ffe2a0;white-space:nowrap;display:inline-block}#foes button{min-width:0;max-width:100%}
 #foes s,.hpbar{display:block;height:8px;background:#0d1330;border-radius:4px;overflow:hidden;margin-top:4px;text-decoration:none}#foes s i{display:block;height:100%;background:#ff7a6a}
 #cmd.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}#cmd.grid button{min-height:58px;font-size:1.12em}
 #cmd.list{display:grid;grid-template-columns:1fr 1fr;gap:9px}#cmd p{grid-column:1/-1;margin:0 .3em}#cmd.list button{text-align:left;padding:.4em .7em}#cmd.list .back{text-align:center}#cmd button{background:#ffffff1c;border-color:#ffffff30}#cmd button.hot{background:var(--gold)}#cmd i{color:#ffd35c;font-style:normal;font-size:.7em;letter-spacing:1px}
-#cmd:empty{visibility:hidden}#cmd.grid p{font-size:.92em;color:#dfe8ff}#cmd em{margin:0}#cmd em.bad{color:#ffb0a4}
+#cmd:empty{visibility:hidden}#cmd.dodge p{font-size:1.35em;text-align:center;margin:.2em 0 .5em}#cmd.dodge em{color:#7fd8ff}.fuse{height:22px;background:#0d1330;border-radius:11px;overflow:hidden}.fuse i{display:block;height:100%;width:100%;background:#ff7a5c}#hac .open{color:#ffb0a4;font-weight:700}#cmd.grid p{font-size:.92em;color:#dfe8ff}#cmd em{margin:0}#cmd em.bad{color:#ffb0a4}
 #cmd.throw{display:grid;grid-template-columns:1fr auto;gap:9px}#cmd.throw p{font-size:1.02em;line-height:1.35}#cmd.throw .hot{font-size:1.35em;min-height:74px;display:flex;align-items:center;justify-content:center;gap:.55em}#cmd.throw .back{align-self:stretch}
 .d20{display:inline-grid;place-items:center;width:1.9em;height:2.1em;background:#c8453f;color:#fff;font-size:.8em;font-weight:700;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 #foes q{quotes:none;float:right;font-size:.8em;color:#cfe0ff}#hac{justify-content:flex-start!important;gap:14px;font-size:.88em;margin-top:8px;color:#dfe8ff;flex-wrap:wrap;row-gap:0}
@@ -113,7 +113,7 @@ button.warn{border-color:var(--red);color:var(--red)}
 </div>
 <div id="gate"><form><h1>Speak the word, and enter</h1><input id="word" type="text" placeholder="Password" aria-label="Password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"><button class="go" id="go" type="submit">Enter</button><p id="msg" role="status"></p></form></div>
 <div id="turn"><p>Please turn your iPad on its side.</p></div>
-<script>window.__v="my939q50";window.__hint="Look at the painting once more.";</script>
-<script src="gate.js?my939q50"></script>
+<script>window.__v="my993wf1";window.__hint="Look at the painting once more.";</script>
+<script src="gate.js?my993wf1"></script>
 </body>
 </html>
