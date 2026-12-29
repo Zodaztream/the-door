@@ -41,6 +41,11 @@ p{margin:.35em 0}
 #fade{position:absolute;inset:0;background:#0d0a1c;pointer-events:none}
 #hud{position:absolute;top:calc(14px + var(--st));left:calc(18px + var(--sl));right:calc(18px + var(--sr));display:flex;justify-content:space-between;align-items:flex-start;gap:16px;pointer-events:none}
 #goal{background:#1b1430d9;padding:.45em .9em;border-radius:8px;max-width:60%}
+#hud .left{max-width:72%}#hud .left #goal{max-width:100%;width:fit-content}
+#tower{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:9px}#tower button{pointer-events:auto;background:#1b1430d9;padding:.35em .9em}#tower button.hot{background:#9fe0ff;border-color:#9fe0ff;color:#10202c}#tower span{background:#1b1430d9;border-radius:8px;padding:.4em .8em;min-height:44px;display:inline-flex;align-items:center;gap:7px}#tower .hp:before{content:"";width:15px;height:15px;border-radius:50%;background:#6fd58a}
+#tower .k i{width:13px;height:24px;background:linear-gradient(#e8e0f4,#e8e0f4) 5px 9px/3px 15px no-repeat,linear-gradient(#e8e0f4,#e8e0f4) 5px 20px/8px 3px no-repeat,radial-gradient(circle at 6.5px 6px,transparent 2.6px,#e8e0f4 3px 5.6px,transparent 6px)}#tower .k.big i{filter:sepia(1) saturate(6) hue-rotate(-12deg);transform:scale(1.35)}
+#now{position:absolute;left:0;right:0;top:30%;text-align:center;font:400 4.2em/1 'Almendra SC',serif;color:#ffd35c;text-shadow:0 3px 14px #000,0 0 4px #000;pointer-events:none;animation:now .5s infinite alternate}@keyframes now{to{transform:scale(1.12)}}
+.plan svg{width:100%;display:block}.plan path{stroke:#8a7ac6;stroke-width:4;fill:none}.plan rect{fill:#33284f;stroke:#8a7ac6;stroke-width:2}.plan .here rect{fill:#6a4a10;stroke:var(--gold);stroke-width:4}.plan text{fill:#f6ecd9;font:700 20px Alegreya,serif;text-anchor:middle}.plan .none{fill:#8f82b4;font-weight:400}.plan .chest{fill:#b86a48;stroke:#ffd35c;stroke-width:3}
 #menu{pointer-events:auto;background:#1b1430d9;min-width:88px}
 #banner{position:absolute;top:17%;left:0;right:0;text-align:center;opacity:0;pointer-events:none;text-shadow:0 2px 10px #000,0 0 3px #000}
 #banner b{display:block;font-size:2.6em;line-height:1.05}#banner i{font-style:normal;font-size:1.1em}
@@ -100,7 +105,7 @@ button.warn{border-color:var(--red);color:var(--red)}
 <div id="game" hidden>
   <div id="stage"><canvas id="c"></canvas></div><div id="flash"></div><div id="fade"></div>
   <div id="dusk"></div><div id="labels"></div>
-  <div id="hud" hidden><div id="goal"></div><button id="menu" type="button">Menu</button></div>
+  <div id="hud" hidden><div class="left"><div id="goal"></div><div id="tower" hidden></div></div><button id="menu" type="button">Menu</button></div><div id="now" hidden></div>
   <div id="banner"></div>
   <div id="battle" hidden><div id="say"></div><div id="roll"></div><div id="bar"><div id="foes"></div><div id="cmd"></div><div id="me"><div><b id="hname"></b><span id="hp"></span></div><span class="hpbar"><i id="hpb"></i></span><div id="focus"></div><div id="hac"></div></div></div></div>
   <div id="pops"></div><div id="toasts"></div>
@@ -108,7 +113,7 @@ button.warn{border-color:var(--red);color:var(--red)}
 </div>
 <div id="gate"><form><h1>Speak the word, and enter</h1><input id="word" type="text" placeholder="Password" aria-label="Password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"><button class="go" id="go" type="submit">Enter</button><p id="msg" role="status"></p></form></div>
 <div id="turn"><p>Please turn your iPad on its side.</p></div>
-<script>window.__v="my8kcuhl";window.__hint="Look at the painting once more.";</script>
-<script src="gate.js?my8kcuhl"></script>
+<script>window.__v="my8u4y4p";window.__hint="Look at the painting once more.";</script>
+<script src="gate.js?my8u4y4p"></script>
 </body>
 </html>
